@@ -1,22 +1,23 @@
 {
   "github": {
-    "username": "Hanzet22"
+    "username": "kalashmishra21"
   },
   "profile": {
-    "name": "HyperGaruda",
-    "username": "Hanzet22",
+    "name": "Kalash Mishra",
+    "username": "kalashmishra21",
     "roles": [
-      "TKJ Student",
+      "Software Engineer",
       "Open Source Developer",
-      "Android-first Builder"
+      "AI/ML Enthusiast"
     ],
-    "bio": "Building practical open-source tools across Rust, Python, web development, Linux, and networking.",
+    "bio": "Building high-performance tools, AI agents, and editorial web experiences.",
     "company": "Independent",
-    "website": "https://hypergaruda-next.netlify.app",
+    "location": "India",
+    "website": "https://github.com/kalashmishra21",
     "socials": {
-      "github": "https://github.com/Hanzet22",
-      "linkedin": "https://www.linkedin.com/in/muhammad-farhan-a08897439/",
-      "email": "mailto:hypergarudatkj@gmail.com"
+      "github": "https://github.com/kalashmishra21",
+      "linkedin": "https://www.linkedin.com/in/kalashmishra21",
+      "email": "mailto:kalashji21@gmail.com"
     }
   },
   "theme": "void-dark",
@@ -28,14 +29,7 @@
     },
     "stats": {
       "enabled": true,
-      "show": [
-        "contributions",
-        "commits",
-        "prs",
-        "issues",
-        "stars",
-        "streak"
-      ]
+      "show": ["contributions", "commits", "prs", "issues", "stars", "streak"]
     },
     "streak": {
       "enabled": true
@@ -44,34 +38,16 @@
       "enabled": true,
       "categories": [
         {
-          "category": "Languages & Scripting",
-          "skills": [
-            "Rust",
-            "Python",
-            "TypeScript",
-            "JavaScript",
-            "Bash"
-          ]
+          "category": "Languages & Core",
+          "skills": ["TypeScript", "JavaScript", "Python", "Go", "HTML5", "CSS3"]
         },
         {
-          "category": "Systems & Networking",
-          "skills": [
-            "Linux",
-            "Android",
-            "Termux",
-            "IPv4",
-            "IPv6"
-          ]
+          "category": "Frameworks & Libraries",
+          "skills": ["React", "Next.js", "Node.js", "Express", "TailwindCSS"]
         },
         {
-          "category": "Tools & Platforms",
-          "skills": [
-            "Git",
-            "GitHub Actions",
-            "MCP",
-            "Vercel",
-            "Google Colab"
-          ]
+          "category": "Cloud & DevOps",
+          "skills": ["Docker", "Git", "GitHub Actions", "Vercel", "Linux"]
         }
       ]
     },
@@ -80,7 +56,7 @@
     }
   },
   "output": {
-    "readmePath": "PROFILE_AURA.md",
+    "readmePath": "PREVIEW.md",
     "assetsDir": ".github/assets/generated",
     "heroSvgFilename": "hero.svg",
     "statsSvgFilename": "stats.svg"
