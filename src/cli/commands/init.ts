@@ -35,7 +35,7 @@ export function registerInitCommand(program: Command): void {
 
       if (!fs.existsSync(workflowPath)) {
         fs.mkdirSync(workflowDir, { recursive: true });
-        
+
         const workflowContent = `name: Generate Profile Aura
 
 on:
@@ -54,22 +54,23 @@ jobs:
     permissions:
       contents: write
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
         with:
-          node-version: 22
+          node-version: 24
 
       - name: Generate Profile Aura
-        run: npx --yes profile-aura@latest build
+        run: npx --yes profile-aura@5.0.1 build
         env:
           GITHUB_TOKEN: \${{ secrets.GH_TOKEN || github.token }}
 
       - name: Generate Snake Animation
-        uses: Platane/snk/svg-only@v3
+        uses: Platane/snk/svg-only@b58af55b7df7854d355d1243ff3d4794692fa7e2 # v3.1.0
         with:
           github_user_name: \${{ github.repository_owner }}
           outputs: |
@@ -78,7 +79,7 @@ jobs:
           GITHUB_TOKEN: \${{ secrets.GITHUB_TOKEN }}
 
       - name: Wrap Snake Game in Profile Aura Theme
-        run: npx --yes profile-aura@latest wrap-snake .github/assets/generated/snake.svg
+        run: npx --yes profile-aura@5.0.1 wrap-snake .github/assets/generated/snake.svg
 
       - name: Commit & Push Changes
         run: |
