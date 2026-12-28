@@ -2,13 +2,13 @@
 
 ## Reporting Security Issues
 
-The Profile Aura maintainers take security seriously. If you discover a security vulnerability, please do NOT create a public GitHub issue.
+The Profile Aura maintainers take security seriously. Please do **not** report security vulnerabilities in a public GitHub issue.
 
-Instead, please report it directly by emailing `kalashji21@gmail.com` or creating a private security advisory on GitHub.
+Report a vulnerability by emailing `kalashji21@gmail.com` or by creating a private security advisory in this repository.
 
 ## Supported Versions
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 2.0.x   | :white_check_mark: |
-| < 2.0   | :x:                |
+| Version | Supported |
+| ------- | --------- |
+| 5.x     | :white_check_mark: |
+| < 5.0   | :x: |
