@@ -18,12 +18,12 @@ import { registerWrapCommand } from './commands/wrap.js';
 import { CacheService } from '../services/cache.js';
 
 const program = new Command();
-const VERSION = '4.1.0';
+const VERSION = '5.0.1';
 
 program
   .name('profile-aura')
-  .description('Profile Aura 2.0 - SVG-First GitHub Profile Generator')
-  .version('4.1.0');
+  .description('Profile Aura - SVG-first GitHub Profile Generator')
+  .version(VERSION);
 
 registerBuildCommand(program);
 registerInitCommand(program);
@@ -45,4 +45,3 @@ if (process.argv.length === 2) {
 }
 
 program.parse(process.argv);
-
